@@ -1,11 +1,10 @@
-/* Fix Navigation Menu */
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 15px 30px;
+    background: #14532d;
 }
-
 nav ul {
     display: flex;
     list-style: none;
@@ -13,17 +12,11 @@ nav ul {
     margin: 0;
     padding: 0;
 }
-
 nav ul li a {
     color: white;
     text-decoration: none;
     font-weight: bold;
 }
-
-nav ul li a:hover, nav ul li a.active {
-    text-decoration: underline;
-}
-
 .logo {
     color: white;
     font-size: 22px;
